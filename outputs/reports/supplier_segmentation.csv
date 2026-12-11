@@ -1,0 +1,11 @@
+supplier_id,total_orders,avg_lead_time,avg_defect_rate,otif_rate,segment,sample_warning
+S001,19,2.1578947368421053,0.11578947368421054,84.21052631578947,Medium Performer,Sufficient Sample
+S002,19,1.4210526315789473,1.1736842105263157,63.1578947368421,Low Performer,Sufficient Sample
+S003,19,3.6315789473684212,1.4947368421052631,57.89473684210527,Low Performer,Sufficient Sample
+S004,19,1.0526315789473684,0.04736842105263158,94.73684210526315,High Performer,Sufficient Sample
+S005,19,1.631578947368421,0.0,52.63157894736842,Low Performer,Sufficient Sample
+S006,3,1.0,0.0,100.0,High Performer,Small Sample
+S007,3,1.6666666666666667,0.6,33.33333333333333,Low Performer,Small Sample
+S008,3,1.6666666666666667,2.1666666666666665,0.0,Low Performer,Small Sample
+S009,3,1.0,0.0,100.0,High Performer,Small Sample
+S010,3,2.0,0.0,100.0,High Performer,Small Sample

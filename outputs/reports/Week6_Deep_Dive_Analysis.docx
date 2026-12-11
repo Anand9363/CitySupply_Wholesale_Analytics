@@ -1,0 +1,118 @@
+# Week 6 – Deep-Dive Analysis
+## CitySupply Wholesale Analytics
+
+### 1. Analysis Objective
+
+The objective of this analysis is to evaluate supplier delivery performance, segment suppliers based on OTIF performance, and investigate whether supplier identity is associated with delivery outcomes.
+
+### 2. Dataset Description
+
+The analysis uses the supplied journey records dataset.
+
+- Total journey records: 110
+- Total suppliers: 10
+- Suppliers selected for the primary statistical analysis: S001–S005
+- Orders analysed in the statistical test: 95
+
+The five selected suppliers each have 19 orders.
+
+### 3. Methodology
+
+#### 3.1 Supplier Performance Analysis
+
+Supplier performance was calculated using:
+
+- Total orders
+- Average lead time
+- Average defect-rate value
+- OTIF success percentage
+
+#### 3.2 Supplier Segmentation
+
+Suppliers were classified using proposed OTIF thresholds:
+
+| Segment | OTIF threshold |
+|---|---|
+| High Performer | 85% or above |
+| Medium Performer | 70% to below 85% |
+| Low Performer | Below 70% |
+
+Suppliers with fewer than 10 orders were flagged as having a small sample size.
+
+#### 3.3 Statistical Testing
+
+A Chi-square test of independence was conducted to examine the association between supplier identity and OTIF outcome for suppliers S001–S005.
+
+Hypotheses:
+
+- Null hypothesis (H0): Supplier identity and OTIF outcome are independent.
+- Alternative hypothesis (H1): Supplier identity and OTIF outcome are associated.
+
+Significance level: 0.05.
+
+Cramér's V was calculated to measure the strength of association.
+
+### 4. Results
+
+Chi-square test results:
+
+| Metric | Result |
+|---|---:|
+| Chi-square statistic | 11.951 |
+| P-value | 0.0177 |
+| Degrees of freedom | 4 |
+| Minimum expected count | 5.60 |
+| Cramér's V | 0.3547 |
+
+Since the p-value is below 0.05, the null hypothesis is rejected. There is statistically significant evidence of an association between supplier identity and OTIF outcome in the analysed sample.
+
+Cramér's V of 0.3547 indicates a moderate association using common interpretation guidelines.
+
+### 5. Key Business Findings
+
+- S004 achieved the highest OTIF rate among the five main suppliers at 94.74%.
+- S001 achieved 84.21%.
+- S005 recorded the lowest OTIF rate among the five at 52.63%.
+- S002 and S003 also recorded OTIF rates below 70%.
+- S006, S009 and S010 recorded 100% OTIF, but each had only three orders, so their results require further validation.
+
+### 6. Business Recommendations
+
+1. Investigate delivery delays and incomplete orders for S002, S003 and S005.
+2. Study S004's delivery processes to identify practices that could be adopted by other suppliers.
+3. Collect more order records for suppliers with small sample sizes.
+4. Monitor supplier OTIF performance regularly.
+
+### 7. Assumptions and Limitations
+
+- The segmentation thresholds are analytical choices, not confirmed company standards.
+- The analysis assumes individual order outcomes are independent; this assumption requires business-context validation.
+- The statistical analysis covers only suppliers S001–S005.
+- Statistical association does not establish causation.
+- The defect-rate measurement scale has not yet been confirmed.
+- The supplied datasets contain supplier, route, journey and delivery information rather than the retail distributor and sales information described in the original project brief.
+- Therefore, customer churn, retail distributor segmentation and cross-selling analysis cannot be reliably completed using the current datasets.
+
+### 8. Tools and Technologies
+
+- Python
+- Pandas
+- SciPy
+- Matplotlib
+- VS Code
+- SQLite
+- Git and GitHub
+
+### 9. Deliverables
+
+- Supplier performance analysis script
+- Supplier segmentation CSV
+- Statistical analysis CSV
+- Supplier OTIF performance chart
+- Methodology and assumptions report
+
+### 10. Conclusion
+
+The deep-dive analysis identified differences in supplier delivery performance and found statistically significant evidence of an association between supplier identity and OTIF outcomes among the five suppliers analysed.
+
+The results provide a starting point for supplier performance monitoring and further investigation.
